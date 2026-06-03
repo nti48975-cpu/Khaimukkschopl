@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ชานมไข่มุก - โปรโมท TikTok</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Tahoma,sans-serif;
+}
+
+body{
+background:linear-gradient(180deg,#ffd6e8,#fff0f7);
+padding:20px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+}
+
+.header{
+background:#ff4f9a;
+color:#fff;
+padding:25px;
+border-radius:20px;
+text-align:center;
+margin-bottom:20px;
+}
+
+.card{
+background:#fff;
+padding:20px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+margin-bottom:20px;
+}
+
+h2,h3{
+color:#ff2d84;
+margin-bottom:10px;
+}
+
+select{
+width:100%;
+padding:12px;
+border-radius:10px;
+border:1px solid #ddd;
+}
+
+.btn{
+display:inline-block;
+margin-top:10px;
+padding:12px 20px;
+background:#ff4f9a;
+color:white;
+text-decoration:none;
+border-radius:10px;
+font-weight:bold;
+}
+
+.btn:hover{
+background:#ff2d84;
+}
+
+.notice{
+margin-top:15px;
+color:#ff2d84;
+font-weight:bold;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<div class="header">
+<h1>💖 ชานมไข่มุก 💖</h1>
+<p>บริการโปรโมท TikTok ❤️ ใจ และ 👀 วิว</p>
+</div>
+
+<div class="card">
+
+<h3>🛒 เลือกแพ็กเกจ</h3>
+
+<select id="package" onchange="updatePrice()">
+
+<option value="">-- เลือกแพ็กเกจ --</option>
+
+<optgroup label="💖 เรทประหยัด">
+<option value="2">30 ใจ / 120 วิว - 2 บาท</option>
+<option value="30">700 ใจ / 1,000 วิว - 30 บาท</option>
+<option value="40">1,000 ใจ / 1,500 วิว - 40 บาท</option>
+<option value="60">2,000 ใจ / 3,000 วิว - 60 บาท</option>
+<option value="80">3,000 ใจ / 5,000 วิว - 80 บาท</option>
+<option value="120">5,000 ใจ / 8,000 วิว - 120 บาท</option>
+<option value="180">10,000 ใจ / 15,000 วิว - 180 บาท</option>
+<option value="300">20,000 ใจ / 30,000 วิว - 300 บาท</option>
+<option value="600">50,000 ใจ / 80,000 วิว - 600 บาท</option>
+<option value="1000">100,000 ใจ / 150,000 วิว - 1,000 บาท</option>
+</optgroup>
+
+<optgroup label="👑 เรทพรีเมียม">
+<option value="15">30 ใจ / 150 วิว - 15 บาท</option>
+<option value="20">50 ใจ / 250 วิว - 20 บาท</option>
+<option value="35">100 ใจ / 500 วิว - 35 บาท</option>
+<option value="150">1,000 ใจ / 5,000 วิว - 150 บาท</option>
+<option value="650">5,000 ใจ / 25,000 วิว - 650 บาท</option>
+<option value="1200">10,000 ใจ / 50,000 วิว - 1,200 บาท</option>
+<option value="5500">50,000 ใจ / 250,000 วิว - 5,500 บาท</option>
+<option value="10000">100,000 ใจ / 500,000 วิว - 10,000 บาท</option>
+<option value="45000">500,000 ใจ / 2,500,000 วิว - 45,000 บาท</option>
+<option value="85000">1,000,000 ใจ / 5,000,000 วิว - 85,000 บาท</option>
+</optgroup>
+
+</select>
+
+<h2 style="margin-top:15px">
+💰 ยอดที่ต้องโอน:
+<span id="price">0</span> บาท
+</h2>
+
+<a class="btn"
+href="https://tmn.app.link/Yqn3WcxaE3b"
+target="_blank">
+💳 สั่งซื้อ / โอนเงิน
+</a>
+
+<p class="notice">
+📸 หลังโอนเงินเสร็จ กรุณาส่งสลิปที่ LINE
+</p>
+
+<a class="btn"
+href="https://line.me/ti/p/XQtGbnmVup"
+target="_blank">
+💚 ส่งสลิปที่ LINE
+</a>
+
+</div>
+
+</div>
+
+<script>
+function updatePrice(){
+const price =
+document.getElementById("package").value;
+
+document.getElementById("price").innerText =
+price || "0";
+}
+</script>
+
+</body>
+</html>
+
+
